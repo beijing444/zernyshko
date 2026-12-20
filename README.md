@@ -40,7 +40,7 @@ zernyshko/
 │   └── bookings.json     # создаётся API при бронировании через backend
 ├── docs/
 │   ├── test-report.docx  # отчёт о тестировании
-│   ├── presentation.pdf  # презентация, 10 слайдов
+│   ├── presentation.pdf  # презентация, 9 слайдов
 ├── main.py               # FastAPI: страницы, меню, контент, бронирования
 ├── requirements.txt
 └── README.md
