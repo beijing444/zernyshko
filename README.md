@@ -45,3 +45,5 @@ zernyshko/
 ├── requirements.txt
 └── README.md
 ```
+## ВАЖНО
+при запуске сайта бывают проблемы с портами попробуйте поменять порты "uvicorn.run("main:app", host="127.0.0.1", -->port=8088<--, reload=False)"
